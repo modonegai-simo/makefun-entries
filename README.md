@@ -1,17 +1,31 @@
-# makefun-entries
+# Sum up 29 November's world news in one image
 
-[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/modonegai-simo/makefun-entries/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/modonegai-simo/makefun-entries/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+A deterministic Node.js program that writes a single 1024×1024 PNG
+infographic summarising the world news of Saturday 29 November 2026:
+Taiwan's local elections and nuclear referendum, the Myanmar junta
+airstrikes, regional briefs for the Americas, Europe, Asia-Pacific and
+the Middle East & Africa, a UTC timeline of the day, and the Friday
+market close.
 
-A program that sums up the world news of Friday 27 November 2026 in one image: it writes a 1024×1024 newspaper-style front page to /output/entry.png.
-
-## Run it
+## Run
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+node main.ts
 ```
+
+Writes `/output/entry.png`. No network, no dependencies — Node 22
+standard library only. Running it twice produces a byte-identical file.
+
+## Entry for
+
+[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/news-image-20261129)
+
+Bounty: [Sum up 29 November's world news in one image](https://make.fun/c/news-image-20261129)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=fgcz8hvf&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
+Referral code: fgcz8hvf
